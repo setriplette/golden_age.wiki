@@ -25,7 +25,7 @@ We are not going to tag parts of speech on the parts of the body, as it is almos
 
 `su ilustre <rs type="body" subtype="metaphor">sangre</rs>`
 
-`his illustrious <rs type="body" subtype="metaphor">blood</rs>
+`his illustrious <rs type="body" subtype="metaphor">blood</rs>`
 
 * some other common body metaphors include mano/hand for handwriting, mano/hand as a declaration of consent to marry, cabeza/head for mind
 * If the metaphor is ABOUT a body part, we tag the whole phrase
