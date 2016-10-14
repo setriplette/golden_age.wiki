@@ -11,7 +11,7 @@ One of the interesting things about our project is that it's hard to tell. Below
 * psychological models also admit subtypes of the big four, like love, jealousy, rage, melancholy, depression, gratitude, grief, surprise.
 * there is always going to be subjectivity in determining what an emotion is. One of our goals is to see if we can describe how Lope represented emotion
 * for our project, **do not worry about determining which emotion it is**. Your only goal is to tag when there is emotion. We'll refine this if need be when we see what our output is.
-### Tips for identifying emotion in the Golden Age Spanish context
+## Tips for identifying emotion in the Golden Age Spanish context
 * tag forms of "gusto" and "disgusto" when they mean pleasure and displeasure. Do not tag gustar in situations like "me gusta el queso" (I like cheese).
 *Tag espressions for congratulations, like "parabién," "albricias" with emotion bc they are social forms that express happiness. Tag "lo siento" and "pésame" as emotions bc they are social forms that express sadness
 * Forms of sentir can be emotional or not. "El sentido" can mean consciousness, meaning, or one of the five senses in addition to "the feeling." Tag as emotion only when it is used as an emotion.
