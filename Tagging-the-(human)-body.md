@@ -1,4 +1,4 @@
-## Bodies and body parts, of humans or animals but not of texts.
+## Bodies and body parts
 
 We're going to use a similar tag set as for emotion, again because our plays in verse with element `<l>` are not very flexible.
 
