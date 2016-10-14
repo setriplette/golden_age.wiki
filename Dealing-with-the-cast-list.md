@@ -17,3 +17,7 @@ For the plays we're working on now, use "cantaro" and "pilgrim" as your identifi
 
 So Doña María of "La moza de cántaro" will have `xml:id = "María_cántaro"`
 
+My favorite character ever, Mizifuf of La gatomaquia, would have `xml:id="Mizifuf_gato"`
+
+In the prose works we do, we will assign an xml:id the first time the character is named and also tag them with `persName type="fict"`
+
