@@ -1,6 +1,6 @@
 ## Emotion tagging in poetry and prose
 Our issue with emotion tagging is that the TEI `<p>` element in prose is much more permissive than verse `<l>`. We're going to use the very versatile `<rs>` element with some attributes to get at our goals with emotion
-* Tag with `<rs type="emotion> nouns, verbs, adjectives, and phrases for feelings
+* Tag with `<rs type="emotion>` nouns, verbs, adjectives, and phrases for feelings
 * Add attribute @ana to tell the part of speech, for example
 `<rs type="emotion" ana="noun">amor</rs>`
 * When you have an expression of emotion that depends on metaphor, especially when it uses words that would not normally indicate emotions, add a @subtype=metaphor
