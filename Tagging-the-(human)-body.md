@@ -31,4 +31,4 @@ For example, in Don Quixote, Altisidora refers to DQ's eyes as "dos soles" [two 
 ## Animals
 Lope loves cats. We tag the body parts of animals as if they were human, even if the word denotes animal, like hoof or snout.
 
-`Lope booped Mizifuf on his wee kitty <rs type="body">snout</rs>`
+`Lope booped Mizifuf on the <rs type="body">snout</rs>`
