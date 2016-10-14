@@ -1,4 +1,5 @@
 Our cast lists for plays will be coded as front matter with nested elements `<castList>`, `<listItem>` and `<role>`, with xml:ids assigned on the roles. There may be other words in the cast list that would correspond to the TEI element `<roleDesc>`, but for the moment I'm not seeing a reason to code those. Below I have the cast list for "La dama boba":
+
 `<front><castList><castItem>LISEO, caballero.</castItem>
 <castItem><role xml:id="Turín_boba">TURÍN</role>, lacayo.</castItem>
 <castItem><role xml:id="Leandro_boba">LEANDRO</role>, caballero.</castItem>
