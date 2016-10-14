@@ -3,7 +3,7 @@ Our cast lists for plays will be coded as front matter with nested elements `<ca
 `<front><castList><castItem>LISEO, caballero.</castItem>
 <castItem><role xml:id="Turín_boba">TURÍN</role>, lacayo.</castItem>
 <castItem><role xml:id="Leandro_boba">LEANDRO</role>, caballero.</castItem>
-<castItem><role xml:id="Otavio_boba">OTAVIO</role>, viejo.</castItem>
+<castItem><role xml:id="Otavio_boba">OTAVIO</role>, viejo.</castItem>`
 
 <castItem><role xml:id="Miseno_boba">MISENO</role>, su amigo.</castItem>
 <castItem><role xml:id="Laurencio_boba">LAURENCIO</role>, caballero.</castItem>
