@@ -9,7 +9,7 @@ Our cast lists for plays will be coded as front matter with nested elements `<ca
 `<castItem><role xml:id="Otavio_boba">OTAVIO</role>, viejo.</castItem>`
 
 `<castItem><role xml:id="Miseno_boba">MISENO</role>, su amigo.</castItem>`
-</castList></front>`
+`</castList></front>`
 
 The important thing to note here is that when I've assigned an xml:id for the role names, I've appended to the character name a one-word signifier for their play. We are going to have lots of Pedros and Celias, and we will want to tell them apart.
 
