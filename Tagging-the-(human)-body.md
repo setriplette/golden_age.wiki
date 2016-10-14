@@ -12,9 +12,11 @@ We are not going to tag parts of speech on the parts of the body, as it is almos
 
 ## What we don't tag
 
-For now, don't tag words that are not for body parts but whose etymology contains a part of the body. For example:
-* don't tag "handbag:
-* don't tag "palmeta" (slap) or "palmatoria (cane)
+* For now, don't tag words that are not for body parts but whose etymology contains a part of the body. For example: "handbag," "bulkhead," "palmeta" (slap) or "palmatoria" (cane).
+* Don't tag forms of mind, reason, or intelligence (mente, razón, entendimiento, discreción, inteligencia, ingenio) as either body or emotion.
+* A "sinrazón" is an injustice. Don't tag this with either body or emotion.
+* Don't tag soul. I debated this one, but if we ever tag it, I want it separate from body, as the Golden Age medical texts were tenuous on the mind-body connection. It seems like a religious judgment if I say we tag soul with mind or soul with body, so I think we'd tag all three separately.
+
 
 ## What we do tag that you're not expecting
 * Tag "espíritu" or "spirit" when it means the vital spirits that drive the beating of the heart and the circulating of the blood. This is a medical term in the 16th-17th centuries. Don't tag "espíritu" or "spirit" when the same word means "ghost," "soul," or "wit"
