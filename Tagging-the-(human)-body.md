@@ -32,6 +32,7 @@ We are not going to tag parts of speech on the parts of the body, as it is almos
 For example, in Don Quixote, Altisidora refers to DQ's eyes as "dos soles" [two suns]. We tag as
 `<rs type="body" subtype="metaphor">dos soles</rs>`
 <rs type="body" subtype="metaphor">two suns</rs>`
+
 ## Animals
 Lope loves cats. We tag the body parts of animals as if they were human, even if the word denotes animal, like hoof or snout.
 
