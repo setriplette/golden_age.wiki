@@ -18,7 +18,7 @@ One of the interesting things about our project is that it's hard to tell. Below
 * Tag espressions for congratulations, like "parabién," "albricias" with emotion bc they are social forms that express happiness. Tag "lo siento" and "pésame" as emotions bc they are social forms that express sadness
 * Forms of sentir can be emotional or not. "El sentido" can mean consciousness, meaning, or one of the five senses in addition to "the feeling." Tag as emotion only when it is used as an emotion.
 * "querer" mean to want, and it is usually not emotional. Don't tag querer if it's "I want a sandwich." Tag it when it means to love, as in "quiero a Celia" (I love Celia).
-*"locura" can mean insanity, or it can be a metaphor for love or jealousy. Tag it when it's just to mean an excess of love or jealousy, but not when it just means plain old crazy. This is a judgment call.
+* "locura" can mean insanity, or it can be a metaphor for love or jealousy. Tag it when it's just to mean an excess of love or jealousy, but not when it just means plain old crazy. This is a judgment call.
 * do not tag "pensar" and other verbs for thinking, or nouns like "razón"
 * "admirar" in the Golden Age usually means to wonder, to be surprised, and is thus an emotion. It rarely (never?) means "to admire."
 * Describing oneself as alive/dead for love are super common. Alive (Nise me da la vida--Nise gives me life) means that the speaker is happy. Being "muerto/muerta" is often a way of saying one is sad or upset. Watch for these.
