@@ -21,4 +21,4 @@ One of the interesting things about our project is that it's hard to tell. Below
 * "locura" can mean insanity, or it can be a metaphor for love or jealousy. Tag it when it's just to mean an excess of love or jealousy, but not when it just means plain old crazy. This is a judgment call.
 * do not tag "pensar" and other verbs for thinking, or nouns like "razón"
 * "admirar" in the Golden Age usually means to wonder, to be surprised, and is thus an emotion. It rarely (never?) means "to admire."
-* Describing oneself as alive/dead for love are super common. Alive (Nise me da la vida--Nise gives me life) means that the speaker is happy. Being "muerto/muerta" is often a way of saying one is sad or upset. Watch for these.
+* Describing oneself as alive/dead for love is super common. Alive (forms of vivir) (Nise me da la vida--Nise gives me life) means that the speaker is happy. Being "muerto/muerta" is often a way of saying one is sad or upset. Watch for these.
