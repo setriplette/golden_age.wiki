@@ -6,11 +6,15 @@ Our texts come from different sources, but the basic parts for Lope plays includ
 
 ## What nests inside front?
 
+* The front matter for Lope plays are simple. They contain the title (maybe), a cast list, and sometimes a stage direction.
+
 `<front><title>La dama boba</title><castList></castList>`
 
 *inside castList, we have castItem, with role and roleDesc nested within
 
 `<castItem><role>Nise</role><roleDesc>dama</roleDesc></castItem>`
+
+* If we have a stage direction in the front matter, let it be a sibling of title and castList.
 
 * Unique xml:ids can be assigned for each character so we can identify them across the project. Your xml:id is the character's name (or part of it, if it is long) and a word that identifies the play. For now, we're going to assign them as an attribute on role name, as role doesn't allow much else as an attribute.
 `<role xml:id="Nise_boba">`
