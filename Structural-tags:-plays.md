@@ -58,6 +58,12 @@ Our texts come from different sources, but the basic parts for Lope plays includ
 * Speakers should have an attribute: `<speaker who="#Casilda">` with their reference code as named in their xml:id inside the quotation marks. Each dramatic speaker will be assigned a unique xml:id, which the first person to tag the play will determine, and which will be stored in our site index. 
 * Never assign an xml:id twice. It exists just once inside your entire set of related xml documents.
 
+* Your scene is likely to end with a stage direction that tells you who exists, with the verb salir (sale/salen)
+
+`<stage>Salen FINEA y NISE</stage>`
+
+This means Finea and Nise have exited. They are now no longer part of the "dichos" standing around the stage in the next scene.
+
 ## What pseudomarkup do I remove?
 
 * Remove the words for act and scene, like "Jornada I" or "Acto I" and "Escena XXVII." We are putting this information in attributes on div.
