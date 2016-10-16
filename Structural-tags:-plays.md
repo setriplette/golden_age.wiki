@@ -43,6 +43,9 @@ Our texts come from different sources, but the basic parts for Lope plays includ
 
 ## What nests inside each scene?
 
+* The elements stage and sp are siblings
+
+* Element speaker and l nest inside sp
 
 * The scenes usually begin with a simple stage direction that tells us who is on stage. For example:
 `<stage>FINEA. CELIA. Dichos.</stage>`
