@@ -1,5 +1,16 @@
-We are using tags from the TEI P5 for both plays and prose.
 
+## Document analysis for the standard Lope play. **These are TEI tags.**
+Our texts come from different sources, but the basic parts for Lope plays include:
+* front matter, which includes only the title and a cast list. We're not looking at performance history in this project.
+* the body of the text, which should contain divs for acts and scenes
+## What nests inside front?
+`<front><title>La dama boba</title><castList></castList>`
+*inside castList, we have castItem, with role and roleDesc nested within
+`<castItem><role>Nise</role><roleDesc>dama</roleDesc></castItem>`
+* This is where unique xml:ids get assigned for drama in TEI. Your xml:id is the character's name (or part of it, if it is long) and a word that identifies the play. Role doesn't allow much inside it.
+`<role xml:id="Nise_boba">`
+
+We are using tags from the TEI P5 for both plays and prose.
 Our primary tags for the structure of plays are
 
 `<sp>/<sp>`
