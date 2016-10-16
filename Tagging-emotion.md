@@ -22,3 +22,4 @@ One of the interesting things about our project is that it's hard to tell. Below
 * do not tag "pensar" and other verbs for thinking, or nouns like "razón"
 * "admirar" in the Golden Age usually means to wonder, to be surprised, and is thus an emotion. It rarely (never?) means "to admire."
 * Describing oneself as alive/dead for love is super common. Alive (forms of vivir) (Nise me da la vida--Nise gives me life) means that the speaker is happy. Being "muerto/muerta" is often a way of saying one is sad or upset. Watch for these.
+* Tag references to the four bodily humors (sanguino, colérico, melancólico, flemático / blood, choler, melancholy, phlegm) as body. I'm seeing Lope talk about these very much like medical texts. Even though they are associated with emotions, for right now, body. Give them a `<subtype="humor">`
