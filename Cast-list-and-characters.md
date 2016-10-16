@@ -1,14 +1,14 @@
-Our cast lists for plays will be coded as front matter with nested elements `<castList>`, `<listItem>` and `<role>`, with xml:ids assigned on the roles. There may be other words in the cast list that would correspond to the TEI element `<roleDesc>`, but for the moment I'm not seeing a reason to code those. Below I have the cast list for "La dama boba":
+Our cast lists for plays will be coded as front matter with nested elements `<castList>`, `<listItem>` and `<role>`, with xml:ids assigned on the roles. There may be other words in the cast list that would correspond to the TEI element `<roleDesc>`. If you have those, code them as well (I thought of a reason it would be good to have this). Below I have the cast list for "La dama boba":
 
-`<front><castList><castItem>LISEO, caballero.</castItem>`
+`<front><castList><castItem>LISEO, <roleDesc>caballero</roleDesc>.</castItem>`
 
-`<castItem><role xml:id="Turín_boba">TURÍN</role>, lacayo.</castItem>`
+`<castItem><role xml:id="Turín_boba">TURÍN</role>, <roleDesc>lacayo</roleDesc.</castItem>`
 
-`<castItem><role xml:id="Leandro_boba">LEANDRO</role>, caballero.</castItem>`
+`<castItem><role xml:id="Leandro_boba">LEANDRO</role>, <roleDesc>caballero</roleDesc>.</castItem>`
 
-`<castItem><role xml:id="Otavio_boba">OTAVIO</role>, viejo.</castItem>`
+`<castItem><role xml:id="Otavio_boba">OTAVIO</role>, <roleDesc>viejo<roleDesc>.</castItem>`
 
-`<castItem><role xml:id="Miseno_boba">MISENO</role>, su amigo.</castItem>`
+`<castItem><role xml:id="Miseno_boba">MISENO</role>, <roleDesc>su amigo<roleDesc>.</castItem>`
 `</castList></front>`
 
 The important thing to note here is that when I've assigned an xml:id for the role names, I've appended to the character name a one-word signifier for their play. We are going to have lots of Pedros and Celias, and we will want to tell them apart.
