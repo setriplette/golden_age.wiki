@@ -2,12 +2,12 @@
 ## Document analysis for the standard Lope play with TEI tags.
 
 Our texts come from different sources, but the basic parts for Lope plays include:
-* front matter, which includes only the title and a cast list. We're not looking at performance history in this project.
-* the body of the text, which should contain divs for acts and scenes
+* front matter, which includes the title, the cast list, and (maybe) the setting
+* the body of the text, which contains acts and scenes
 
 ## What nests inside front?
 
-* The front matter for Lope plays are simple. They contain the title (maybe), a cast list, and sometimes a stage direction.
+* You will always have title and cast list, and you may or may not have a setting.
 
 `<front><title>La dama boba</title><castList></castList>`
 
@@ -24,9 +24,14 @@ Our texts come from different sources, but the basic parts for Lope plays includ
 
 
 
-* Inside body, our large containers are acts (always three in Lope) and scenes (many).
+* Inside body, our largest containers are acts. There are three in a Lope play.
+
+* The next-largest container is scene There can be many scenes in an act--I've seen more than 40.
+
 * The word for act in Spanish is "acto" or "jornada"
-* The word for scene is "escena", and the editing convention appears to be to declare a new scene any time a character enters or exits.
+
+* The word for scene is "escena", and the editing convention appears to be to declare a new scene any time a character enters or exits. This is why there can be so many
+
 * Acts and scenes are tagged as attributes on `<div>` with attribute `n=` to tell their number
 
 `<div type="act" n="1">`
