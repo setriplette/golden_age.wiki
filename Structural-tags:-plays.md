@@ -26,11 +26,11 @@ Our texts come from different sources, but the basic parts for Lope plays includ
 
 * Inside body, our largest containers are acts. There are three in a Lope play.
 
-* The next-largest container is scene There can be many scenes in an act--I've seen more than 40.
+* The next-largest container is scene. There can be many scenes in an act--I've seen more than 40.
 
 * The word for act in Spanish is "acto" or "jornada"
 
-* The word for scene is "escena", and the editing convention appears to be to declare a new scene any time a character enters or exits. This is why there can be so many
+* The word for scene is "escena", and the editing convention appears to be to declare a new scene any time a character enters or exits. This is why there can be so many.
 
 * Acts and scenes are tagged as attributes on `<div>` with attribute `n=` to tell their number
 
