@@ -11,7 +11,7 @@ Our texts come from different sources, but the basic parts for Lope plays includ
 
 `<front><title>La dama boba</title><castList></castList>`
 
-*inside castList, we have castItem, with role and roleDesc nested within
+* inside castList, we have castItem, with role and roleDesc nested within
 
 `<castItem><role>Nise</role><roleDesc>dama</roleDesc></castItem>`
 
