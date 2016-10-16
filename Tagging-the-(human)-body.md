@@ -33,6 +33,8 @@ For example, in Don Quixote, Altisidora refers to DQ's eyes as "dos soles" [two 
 `<rs type="body" subtype="metaphor">dos soles</rs>`
 <rs type="body" subtype="metaphor">two suns</rs>`
 
+* code references to the four humors as for sangre. I just found "colérico" which is the humor associated with anger. This is a tough call, but for medical humorism, I'm calling it as body.
+
 ## Animals
 Lope loves cats. We tag the body parts of animals as if they were human, even if the word denotes animal, like hoof or snout.
 
