@@ -43,7 +43,7 @@ Our texts come from different sources, but the basic parts for Lope plays includ
 
 ## What nests inside each scene?
 
-* The elements stage and sp are siblings
+* The elements stage and sp are children of <div type="scene">. They are siblings vis à vis each other
 
 * Element speaker and l (the element name for verse line) nest inside sp
 
