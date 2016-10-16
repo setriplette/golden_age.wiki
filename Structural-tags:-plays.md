@@ -45,7 +45,7 @@ Our texts come from different sources, but the basic parts for Lope plays includ
 
 * The elements `<stage>` and `<sp>` are children of `<div type="scene">`. They are siblings vis à vis each other
 
-* Element speaker and l (the element name for verse line) nest inside sp
+* Element `<speaker>` and `<l>` (the element name for verse line) nest inside `<sp>`
 
 * The scenes usually begin with a simple stage direction that tells us who is on stage. For example:
 `<stage>FINEA. CELIA. Dichos.</stage>`
