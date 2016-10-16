@@ -33,7 +33,7 @@ For example, in Don Quixote, Altisidora refers to DQ's eyes as "dos soles" [two 
 `<rs type="body" subtype="metaphor">dos soles</rs>`
 <rs type="body" subtype="metaphor">two suns</rs>`
 
-* code references to the four humors as for sangre. I just found "colérico" which is the humor associated with anger. This is a tough call, but for medical humorism, I'm calling it as body. Tag them with a `<subtype="humor">` when they are clearly referencing the bodily humor. You will see other uses of sangre, but not of colérico/cólera/choler, melancólico/melancholía/melancholy, flemática/flema/phlegm.
+* code references to the four humors as for sangre. I just found "colérico" which is the humor associated with anger. This is a tough call, but for medical humorism, I'm calling it as body. Tag them with a `<subtype="humor">` when they are clearly referencing the bodily humor. You will see other uses of sangre, but not of colérico/cólera/choler, melancólico/melancholía/melancholy, flemática/flema/phlegm. If you see "sanguínea / sanguine" that's a reference to the humor for sure; most other instances of sangre are just everyday blood-blood.
 
 ## Animals
 Lope loves cats. We tag the body parts of animals as if they were human, even if the word denotes animal, like hoof or snout.
