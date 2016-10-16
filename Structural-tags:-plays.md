@@ -45,6 +45,8 @@ Our texts come from different sources, but the basic parts for Lope plays includ
 
 * The elements `<stage>` and `<sp>` are children of `<div type="scene">`. They are siblings vis à vis each other
 
+* `<stage>` is usually a sibling of `<sp>`, but it can be a child if the stage direction is supposed to occur during the character's speech. This is usually noted in pseudomarkup, though there may be a case or two where it's a judgment call.
+
 * Element `<speaker>` and `<l>` (the element name for verse line) nest inside `<sp>`
 
 * The scenes usually begin with a simple stage direction that tells us who is on stage. For example:
