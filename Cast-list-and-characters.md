@@ -13,7 +13,7 @@ Our cast lists for plays will be coded as front matter with nested elements `<ca
 
 The important thing to note here is that when I've assigned an xml:id for the role names, I've appended to the character name a one-word signifier for their play. We are going to have lots of Pedros and Celias, and we will want to tell them apart.
 
-For the plays we're working on now, use "cantaro" and "pilgrim" as your identifiers. If we do other works, pick a word or word part that is memorable. For example, for Peribáñez, I might use peri, because it's unique, and for Gatomaquia, I might use gato.
+For the texts we're working on now, use "cantaro" and "pilgrim" as your identifiers. If we do other works, pick a word or word part that is memorable. For example, for Peribáñez, I might use peri, because it's unique, and for Gatomaquia, I might use gato.
 
 So Doña María of "La moza de cántaro" will have `xml:id = "María_cántaro"`
 
