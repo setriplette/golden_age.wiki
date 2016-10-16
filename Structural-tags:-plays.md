@@ -3,6 +3,7 @@
 Our texts come from different sources, but the basic parts for Lope plays include:
 * front matter, which includes only the title and a cast list. We're not looking at performance history in this project.
 * the body of the text, which should contain divs for acts and scenes
+
 ## What nests inside front?
 `<front><title>La dama boba</title><castList></castList>`
 *inside castList, we have castItem, with role and roleDesc nested within
