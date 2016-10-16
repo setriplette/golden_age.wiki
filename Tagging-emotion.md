@@ -8,7 +8,7 @@ Our issue with emotion tagging is that the TEI `<p>` element in prose is much mo
 
 ## But what emotion is it?
 One of the interesting things about our project is that it's hard to tell. Below are some of the ways I've thought through emotion
-* current psychological research defines the four big emotions as happiness, sadness, fear, and anger.
+* current psychological research defines the four big emotions as happiness, sadness, fear, and anger. If you saw Inside Out, you saw a version of this research dramatized for children!
 * psychological models also admit subtypes of the big four, like love, jealousy, rage, melancholy, depression, gratitude, grief, surprise.
 * there is always going to be subjectivity in determining what an emotion is. One of our goals is to see if we can describe how Lope represented emotion
 * for our project, **do not worry about determining which emotion it is**. Your only goal is to tag when there is emotion. We'll refine this if need be when we see what our output is.
