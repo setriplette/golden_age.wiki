@@ -9,3 +9,11 @@ For people, there's a potential attribute on the persName tag, type="myth" or ty
 `<persName type="hist">Enrique IV rey de Castilla</persName>`
 
 `<persName type="myth">Apollo</persName>`
+
+For Biblical people, tag with
+
+`<persName type="bibl">Dios</persName>`
+
+For groups, like the knights of Santiago, tag
+
+`<persName type="group">caballeros de Santiago</persName>`
