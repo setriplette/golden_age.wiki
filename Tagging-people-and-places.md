@@ -17,3 +17,7 @@ For Biblical people, tag with
 For groups, like the knights of Santiago, tag
 
 `<persName type="group">caballeros de Santiago</persName>`
+
+For fictional characters from other works
+
+`<persName type="fict">Amadís</persName>`
