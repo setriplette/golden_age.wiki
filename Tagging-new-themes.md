@@ -8,5 +8,5 @@
 * Tag words for animals in rs type = animal
 * Tag words for religion in rs type = religion (when not person)
 * Tag words for marriage in rs type = marriage
-* Tag words for war in rs type = war
+
 
