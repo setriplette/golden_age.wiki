@@ -1,5 +1,5 @@
 ## Emotion tagging in poetry and prose
-Our issue with emotion tagging is that the TEI `<p>` element in prose is much more permissive than verse `<l>`. We're going to use the very versatile `<w>` element with some attributes to get at our goals with emotion
+Our issue with emotion tagging is that the TEI `<p>` element in prose is much more permissive than verse `<l>`. We're going to use the `<w>` element with some attributes to get at our goals with emotion
 * Tag with `<w type="emotion>` nouns, verbs, adjectives, and phrases for feelings
 * Add attribute @ana to tell the part of speech, for example
 `<w type="emotion" ana="noun">amor</rs>`
