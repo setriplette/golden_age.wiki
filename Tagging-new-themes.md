@@ -6,5 +6,5 @@
 * Tag economic language in rs type = economic (money, wealth, rich/poor)
 * Tag words for social class in rs type = socialClass (names for classes--noble, labrador, hidalgo or jobs like pastor. "Sangre" might be tagged here when it means nobility.)
 * Tag words for animals in rs type = animal
-* Tag words for religion in rs type = religion
+* Tag words for religion in rs type = religion (when not person)
 
