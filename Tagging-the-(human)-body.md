@@ -4,9 +4,9 @@ We're going to use a similar tag set as for emotion, again because our plays in 
 
 For a simple body part, in a phrase like "give me your hand" "dadme acá vuestra mano," we tag
 
-`give me your <rs type="body">hand</rs>`
+`give me your <w type="body">hand</w>`
 
-`dadme acá vuestra <rs type="body>mano</rs>`
+`dadme acá vuestra <w type="body>mano</w>`
 
 We are not going to tag parts of speech on the parts of the body, as it is almost always going to be a noun.
 
@@ -40,4 +40,4 @@ For example, in Don Quixote, Altisidora refers to DQ's eyes as "dos soles" [two 
 ## Animals
 Lope loves cats. We tag the body parts of animals as if they were human, even if the word denotes animal, like hoof or snout.
 
-`Lope booped Mizifuf on the <rs type="body">snout</rs>`
+`Lope booped Mizifuf on the <w type="body">snout</w>`
