@@ -4,10 +4,15 @@
 * Tag words for violence in w type = violence 
 * Tag words for justice in w type = justice
 * Tag economic language in w type = economic (money, wealth, rich/poor)
-* Tag words for social class in w type = socialClass (names for classes--noble, labrador, hidalgo or professions/jobs like letrado, mercader, pastor.)
+* Tag names of professions in w type = profession
+* Tag words that refer to nobility in w type = noble (caballero, rey, gentilhombre, ilustre, hidalgo--the non-professions of nobility)
 * Tag words for animals in w type = animal
 * Tag words for religion in w type = religion (when not person)
 * Tag words for marriage in w type = marriage
+* Tag emotion with w type = emotion and part of speech
+* Tag body parts with w type = body
+* Tag food/drink with w type = food
+* Tag specific items of clothing with w type = clothing
 Note: code sangre as body
 *tag words related to reading or writing in w type = lit
 
