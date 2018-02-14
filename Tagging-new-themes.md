@@ -6,7 +6,7 @@
 * Tag economic language in w type = economic (money, wealth, rich/poor)
 * Tag names of professions in w type = profession
 * Tag words that refer to nobility in w type = noble (caballero, rey, gentilhombre, ilustre, hidalgo--the non-professions of nobility)
-* Tag words for animals in w type = animal
+* Tag words for animals in w type = animal (nouns only, not verbs like to fish or adjectives like wild)
 * Tag words for religion in w type = religion (when not person)
 * Tag words for marriage in w type = marriage
 * Tag emotion with w type = emotion and part of speech
