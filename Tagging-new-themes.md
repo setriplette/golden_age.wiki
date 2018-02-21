@@ -11,9 +11,10 @@
 * Tag words for marriage in w type = marriage
 * Tag emotion with w type = emotion and part of speech
 * Tag body parts with w type = body
+* Note: code sangre as body
 * Tag food/drink with w type = food
 * Tag specific items of clothing with w type = clothing
-*Note: code sangre as body
-*tag words related to reading or writing in w type = lit
+* tag words related to reading or writing in w type = lit
+* Tag jewels and precious metals in w type = precious
 
 
