@@ -16,5 +16,6 @@
 * Tag specific items of clothing with w type = clothing
 * tag words related to reading or writing in w type = lit
 * Tag jewels and precious metals in w type = precious
+* tag diction for lower class people in w type = "low"
 
 
