@@ -12,7 +12,7 @@
 * Tag emotion with w type = emotion and part of speech
 * Tag body parts with w type = body
 * Note: code sangre as body
-* Tag food/drink with w type = food
+* Tag food/drink with w type = food. If an animal is being eaten, it is food. Otherwise animal.
 * Tag specific items of clothing, textiles, and references to sewing with w type = clothing
 * tag words related to reading or writing in w type = lit
 * Tag jewels and precious metals in w type = precious
