@@ -15,7 +15,7 @@
 * Tag food/drink with w type = food. If an animal is being eaten, it is food. Otherwise animal.
 * Tag specific items of clothing, textiles, and references to sewing with w type = clothing
 * tag words related to reading or writing in w type = lit
-* Tag jewels and precious metals in w type = precious
+* Tag jewels and precious metals in w type = precious. Also other precious substances like perfume, but not textiles.
 * tag diction for lower class people in w type = "low"
 
 
