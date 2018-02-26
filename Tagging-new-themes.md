@@ -13,7 +13,7 @@
 * Tag body parts with w type = body
 * Note: code sangre as body
 * Tag food/drink with w type = food
-* Tag specific items of clothing with w type = clothing
+* Tag specific items of clothing, textiles, and references to sewing with w type = clothing
 * tag words related to reading or writing in w type = lit
 * Tag jewels and precious metals in w type = precious
 * tag diction for lower class people in w type = "low"
