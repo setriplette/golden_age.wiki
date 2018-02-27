@@ -16,6 +16,6 @@
 * Tag specific items of clothing, textiles, and references to sewing with w type = clothing
 * tag words related to reading or writing in w type = lit
 * Tag jewels and precious metals in w type = precious. Also other precious substances like perfume, but not textiles.
-* tag diction for lower class people that does not refer to a profession in w type = "low". Note: "criado" and "lacayo" belong to professions. This is for words like "vil" or "pobre"
+* tag diction for lower class people that does not refer to a profession in w type = "low". Note: "criado" and "lacayo" belong to professions. This is for words like "vil" or "pobre". I have put "esclavo" with low, because it could not be construed as part of a middle or working class.
 
 
